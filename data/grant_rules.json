@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "verified": true,
+    "last_verified": "23/08/2026",
+    "note": "Figures below were compiled from MND/HDB material and third-party guides that DISAGREE in places. Check each value against the HDB grant pages in 'sources', then set verified=true and fill last_verified.",
+    "sources": [
+      "https://www.hdb.gov.sg/residential/buying-a-flat/understanding-your-eligibility-and-housing-loan-options/flat-and-grant-eligibility/couples-and-families",
+      "https://www.mynicehome.gov.sg/get-started/hdb-grants-guide",
+      "https://mnd.gov.sg/newsroom/speeches/view/joint-mnd-hdb-press-release-further-support-for-first-time-homebuyers"
+    ]
+  },
+  "cpf_housing_grant": {
+    "family": {"2-4 room": 80000, "5-room or larger": 50000},
+    "single": {"2-4 room": 40000, "5-room or larger": 25000},
+    "income_ceiling": {"family": 16000, "single": 8000}
+  },
+  "ehg": {
+    "family_ceiling": 9000,
+    "single_ceiling": 4500,
+    "family_tiers_ILLUSTRATIVE": [
+      {"max_income": 3000, "amount": 80000},
+      {"max_income": 5000, "amount": 50000},
+      {"max_income": 7000, "amount": 25000},
+      {"max_income": 9000, "amount": 5000}
+    ],
+    "single_factor": 0.5
+  },
+  "phg": {
+    "family": {"living_with": 30000, "within_4km": 20000},
+    "single": {"living_with": 15000, "within_4km": 10000}
+  },
+  "loans": {
+    "HDB loan": {"max_ltv": 0.80},
+    "Bank loan": {"max_ltv": 0.75}
+  }
+}

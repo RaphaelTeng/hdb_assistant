@@ -1,0 +1,6 @@
+streamlit>=1.38
+openai>=1.40
+pandas
+streamlit run Home.pyplotly
+requests
+beautifulsoup4
